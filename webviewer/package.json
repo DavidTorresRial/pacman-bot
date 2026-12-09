@@ -1,0 +1,12 @@
+{
+  "name": "pacmanbot-webviewer",
+  "private": true,
+  "description": "Live viewer and optional remote brain for PacmanBot. No dependencies.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "viewer": "node server.js",
+    "brain": "node brain.js",
+    "test": "node --test"
+  }
+}

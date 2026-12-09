@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PacmanBot</string>
+    <string name="title">PacmanBot</string>
+    <string name="subtitle">Real-time screen vision and maze AI</string>
+    <string name="accessibility_off">1. Enable accessibility service</string>
+    <string name="accessibility_on">Accessibility service enabled</string>
+    <string name="start_capture">2. Start bot (screen capture)</string>
+    <string name="accessibility_description">Presses the on-screen D-pad of the maze game, based on what the bot sees through screen capture. It does not read or store any other screen content.</string>
+</resources>
